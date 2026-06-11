@@ -60,4 +60,5 @@ As imagens de teste são carregadas a partir de uma pasta contendo os arquivos a
 
 Os modelos executam a segmentação das peças automotivas e salvam os resultados em diretórios separados, facilitando a comparação visual entre as diferentes arquiteturas avaliadas.
 
+Contato: nicholas.silva@al.infnet.edu.br
 
